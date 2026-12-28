@@ -1,0 +1,1 @@
+import{$n as D}from"./main-7MGPIVZL.js";var t=D(`Browser`,{web:()=>import(`./chunk-Ch8Eb_42.js`).then(e=>new e.BrowserWeb)});export{t as Browser};
