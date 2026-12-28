@@ -1,0 +1,1 @@
+import{$n as D}from"./main-FOOHM2LR.js";var t=D(`Browser`,{web:()=>import(`./chunk-BKSYV5eQ.js`).then(e=>new e.BrowserWeb)});export{t as Browser};

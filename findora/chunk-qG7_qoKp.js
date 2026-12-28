@@ -1,0 +1,1 @@
+import{$n as D}from"./main-FOOHM2LR.js";var o=D(`App`,{web:()=>import(`./chunk-txo7gHhO.js`).then(e=>new e.AppWeb)});export{o as App};
