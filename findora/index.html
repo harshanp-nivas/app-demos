@@ -10,6 +10,25 @@
     <link rel="apple-touch-icon" href="findora-192.png">
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="mark.svg">
+    <style>
+      /* Keep required markers in the margin without indenting nested inputs. */
+      fd-add label[for="item-name"],
+      fd-add label:has(> input:required) {
+        padding-inline-start: 0;
+      }
+      fd-add label[for="item-name"]::before,
+      fd-add label:has(> input:required)::before {
+        inset-inline-start: -0.85rem;
+      }
+
+      /* Hide the Location arrow while keeping saved place suggestions. */
+      fd-add input[name="place"]::-webkit-calendar-picker-indicator {
+        display: none !important;
+      }
+      fd-add input[name="place"]::-webkit-list-button {
+        display: none !important;
+      }
+    </style>
   <style>@media print{body{background:#fff}}*{box-sizing:border-box;min-width:0}body{--blue:#324bcd;--line:#dfe4e6;margin:0;background:#f7f8f5;color:#172b32;font:16px/1.45 Segoe UI,sans-serif;overflow-wrap:anywhere}a{text-decoration:none;color:inherit}h1,h2,p{margin:0}h1{font:normal clamp(34px,4vw,54px)/1.13 Georgia;letter-spacing:-1.6px;margin:5px 0}h2{font-size:21px;letter-spacing:-.5px}p{color:#53646a}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}</style><link rel="stylesheet" href="styles-E5UPXV2U.css" media="print" data-beasties-media="all"><noscript><link rel="stylesheet" href="styles-E5UPXV2U.css"></noscript></head>
   <body>
     <fd-root>
