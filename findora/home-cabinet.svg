@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  <defs>
+    <linearGradient id="wood" x2=".2" y2="1"><stop stop-color="#ffd39b"/><stop offset="1" stop-color="#eca361"/></linearGradient>
+    <linearGradient id="blue" x2=".45" y2="1"><stop stop-color="#698bff"/><stop offset="1" stop-color="#304acc"/></linearGradient>
+    <linearGradient id="pot"><stop stop-color="#fff"/><stop offset=".6" stop-color="#fff8e8"/><stop offset="1" stop-color="#e9dace"/></linearGradient>
+    <pattern id="reed" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 2h4M4 5h4" stroke="#bb6a3c" stroke-width="2.7"/></pattern>
+    <path id="star" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/>
+    <g id="knob"><circle cy="3" r="5" fill="#af623a"/><circle r="5" fill="#744533"/><circle cy="-1" r="4" fill="#865035"/></g>
+    <g id="book"><rect width="15" height="49" rx="2"/><path d="M3 6h9M3 10h9M3 41h9" stroke="#fff" stroke-width="2" opacity=".75"/></g>
+  </defs>
+  <path d="M43 279C15 217 61 188 106 169S133 50 247 45C385 39 473 128 446 279Z" fill="#d8e2ff"/>
+  <circle cx="284" cy="165" r="128" fill="#cad8ff"/>
+  <path d="M353 40h15c2-8 15-10 21-4 5-17 31-16 34 2 12-4 20 1 23 9h-93a3.5 3.5 0 0 1 0-7" fill="#fff" opacity=".7"/>
+  <ellipse cx="240" cy="281" rx="211" ry="12" fill="#b6c6ef" opacity=".65"/>
+  <ellipse cx="263" cy="280" rx="131" ry="7" fill="#9bafdb" opacity=".6"/>
+  <path d="M37 184C12 112 97 116 79 161c-14 34-52-20 43-57" stroke="#8299de" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7"/>
+  <g transform="translate(135 80) rotate(-10)">
+    <path d="M0 43C-6 36-35 7-35-9A35 35 0 0 1 35-9C35 8 8 35 0 43Z" fill="#3044bb"/>
+    <path d="M-4 42C-14 31-39 7-39-10a34 34 0 0 1 68 0C29 6 6 31-4 42" fill="url(#blue)"/>
+    <circle cx="-5" cy="-10" r="16" fill="#fff"/>
+    <circle cx="-5" cy="-10" r="9" fill="#ffbb55"/>
+  </g>
+  <use href="#star" x="77" y="77" fill="#ffad39"/><use href="#star" x="196" y="40" fill="#fff"/>
+  <use href="#star" x="424" y="124" fill="#fff"/><use href="#star" x="404" y="93" fill="#f9a429"/>
+  <circle cx="96" cy="48" r="3" fill="#7794ed"/><circle cx="437" cy="192" r="4" fill="#8ba6eb"/>
+  <!-- Framed landscape and a small stack of books -->
+  <g transform="translate(250 62)">
+    <rect x="4" y="3" width="77" height="83" rx="3" fill="#9a593c"/>
+    <rect width="77" height="83" rx="3" fill="#c57844"/>
+    <rect x="4" y="4" width="69" height="75" fill="#fff8ef"/>
+    <path fill="#ffdfae" d="M11 11h55v59H11z"/>
+    <circle cx="45" cy="29" r="11" fill="#ff9054"/>
+    <path d="M11 54 32 31 58 61 66 46v24H11" fill="#7694cf"/>
+    <path d="M11 65Q28 62 40 51T66 39v31H11" fill="#375c87"/>
+  </g>
+  <rect x="166" y="131" width="77" height="14" rx="4" fill="#374d99"/>
+  <path d="M175 134h68v8h-68q-5-4 0-8" fill="#fff0d9"/>
+  <rect x="177" y="119" width="72" height="12" rx="3" fill="#ed7853"/>
+  <path d="M177 122h64q4 3 0 6h-64" fill="#fff5dd"/>
+  <rect x="170" y="109" width="62" height="10" rx="3" fill="#3c918c"/>
+  <path d="M178 112h54v4h-54z" fill="#fff"/>
+  <!-- Clock -->
+  <path d="M345 145l7-12m25 12-7-12" stroke="#203965" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="365" cy="113" r="28" fill="#192f62"/>
+  <circle cx="361" cy="113" r="28" fill="#37538f"/>
+  <circle cx="361" cy="113" r="23" fill="#fffcf2"/>
+  <path d="M361 94v3m0 32v3m-19-19h3m32 0h3m-19-12v12l10 5" stroke="#20365c" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="361" cy="113" r="3" fill="#f09241"/>
+  <!-- Oak sideboard -->
+  <path d="M158 254h19l-6 27h-11zm191 0h18l2 27h-11zm34-4h12l-1 23h-8" fill="#9d5936"/>
+  <rect x="148" y="146" width="253" height="116" rx="5" fill="#ab603a"/>
+  <rect x="148" y="146" width="234" height="116" rx="4" fill="#d8894d"/>
+  <rect x="155" y="153" width="219" height="101" rx="2" fill="#78442e"/>
+  <rect x="155" y="154" width="115" height="49" rx="3" fill="url(#wood)"/>
+  <rect x="155" y="206" width="115" height="47" rx="3" fill="url(#wood)"/>
+  <path d="M162 161h98m-98 51h98" stroke="#ffe1ba" opacity=".7" stroke-linecap="round"/>
+  <use href="#knob" x="212" y="178"/><use href="#knob" x="212" y="229"/>
+  <path d="M271 149v110m0-50h103" stroke="#dd9153" stroke-width="7"/>
+  <use href="#book" fill="#ff9566" x="281" y="156"/>
+  <use href="#book" fill="#faf0d8" x="296" y="156"/>
+  <use href="#book" fill="#698bde" x="311" y="156"/>
+  <use href="#book" fill="#43a797" transform="translate(328 161) rotate(-21)"/>
+  <rect x="282" y="222" width="84" height="32" rx="4" fill="#eda561"/>
+  <rect x="282" y="222" width="84" height="32" rx="4" fill="url(#reed)"/>
+  <rect x="279" y="218" width="90" height="7" rx="2" fill="#ffd094"/>
+  <rect x="313" y="231" width="21" height="9" rx="3" fill="#fff1d7"/>
+  <rect x="142" y="144" width="264" height="11" rx="4" fill="#b46b3b"/>
+  <rect x="142" y="144" width="245" height="10" rx="4" fill="#ffce90"/>
+  <!-- Leafy plant in a ribbed pot -->
+  <g stroke="#25695f" stroke-width="3" stroke-linecap="round">
+    <path d="M105 238q-3-48-40-67m41 62q4-54 32-75m-32 76q-19-72 0-94m3 97q9-31 43-37m-46 36q-17-44-45-33"/>
+  </g>
+  <path d="M83 185q-42 0-44-37 36-2 44 37" fill="#3a9884"/>
+  <path d="M98 166q-24-35 12-56 14 29-12 56" fill="#27776f"/>
+  <path d="M118 182q-6-38 30-49 7 35-30 49" fill="#58ae8c"/>
+  <path d="M91 217q-31 9-51-17 23-19 51 17" fill="#24796f"/>
+  <path d="M118 219q13-40 53-29-7 30-53 29" fill="#248272"/>
+  <path d="M97 202q-21-29-55-15 18 28 55 15" fill="#63b78b"/>
+  <path d="M119 219q17-21 46-25M83 185l-33-30m48 11 10-44m10 60 24-41" stroke="#1c655d" opacity=".55" stroke-width="1.6"/>
+  <path d="M74 231h63l-6 41q-1 9-12 9H93q-12 0-13-8Z" fill="url(#pot)"/>
+  <path d="m84 237 5 36m6-36 3 37m8-37v37m11-37-3 37m13-37-4 36" stroke="#e2cbb3" stroke-width="2" opacity=".6"/>
+  <rect x="71" y="224" width="69" height="13" rx="4" fill="#fffaf1"/>
+  <!-- Labeled keepsake box -->
+  <rect x="337" y="247" width="94" height="39" rx="5" fill="#344aa7"/>
+  <rect x="337" y="247" width="78" height="39" rx="5" fill="#5172dd"/>
+  <rect x="334" y="241" width="100" height="12" rx="3" fill="#425ac6"/>
+  <rect x="334" y="241" width="84" height="12" rx="3" fill="#7895fe"/>
+  <rect x="360" y="260" width="32" height="15" rx="3" fill="#fff9e9"/>
+  <path d="M367 267h18" stroke="#e19950" stroke-width="3" stroke-linecap="round"/>
+</svg>
